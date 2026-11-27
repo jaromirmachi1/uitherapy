@@ -20,6 +20,19 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(url);
   }
 
+  // Starobělská 52 concept (public/projects/starobelska, static export from the starobelska project:
+  // `node scripts/export-demo.mjs` there, then copy out-demo/ here)
+  if (pathname === "/projects/starobrnenska" || pathname.startsWith("/projects/starobrnenska/")) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.replace("/projects/starobrnenska", "/projects/starobelska");
+    return NextResponse.redirect(url);
+  }
+  if (pathname === "/projects/starobelska" || pathname.startsWith("/projects/starobelska/")) {
+    const url = request.nextUrl.clone();
+    url.pathname = `${pathname.replace(/\/$/, "")}/index.html`;
+    return NextResponse.rewrite(url);
+  }
+
   const pathnameLocale = locales.find(
     (locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`),
   );
