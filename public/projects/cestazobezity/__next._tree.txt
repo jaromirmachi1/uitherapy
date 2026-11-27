@@ -1,0 +1,4 @@
+:HL["/projects/cestazobezity/_next/static/chunks/0j87gfhxg9e32.css","style"]
+:HL["/projects/cestazobezity/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"qxi06EtW6ScYbLnAs_MOz","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

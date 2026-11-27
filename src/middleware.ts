@@ -33,6 +33,14 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(url);
   }
 
+  // Cesta z obezity redesign (public/projects/cestazobezity, static export from the cestazobezity project:
+  // `npm run export:uitherapy` there, then copy out/ here)
+  if (pathname === "/projects/cestazobezity" || pathname.startsWith("/projects/cestazobezity/")) {
+    const url = request.nextUrl.clone();
+    url.pathname = `${pathname.replace(/\/$/, "")}/index.html`;
+    return NextResponse.rewrite(url);
+  }
+
   const pathnameLocale = locales.find(
     (locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`),
   );
