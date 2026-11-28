@@ -1,5 +1,5 @@
-:HL["/projects/cestazobezity/_next/static/chunks/0j87gfhxg9e32.css","style"]
+:HL["/projects/cestazobezity/_next/static/chunks/0qxg87xjaf016.css","style"]
 :HL["/projects/cestazobezity/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"akce","h":64,"c":"$Q2"}]]
-0:{"b":"qxi06EtW6ScYbLnAs_MOz","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"HMVT05BuFzx_uOw2T4Xm4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
