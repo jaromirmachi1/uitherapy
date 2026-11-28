@@ -1,4 +1,4 @@
 :HL["/projects/cestazobezity/_next/static/chunks/04cxzost-3zfo.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"dz1oKfZ1uCDWhGMO8XgGV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"f_bc3F2iokPCcuPNtxcsw","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
