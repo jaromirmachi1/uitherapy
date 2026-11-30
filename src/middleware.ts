@@ -41,6 +41,14 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(url);
   }
 
+  // Sweet Dreams concept (public/projects/sweetdreams, static export from the sweetdreams-web project:
+  // `npm run export:uitherapy` there, then copy out-uitherapy/ here)
+  if (pathname === "/projects/sweetdreams" || pathname === "/projects/sweetdreams/") {
+    const url = request.nextUrl.clone();
+    url.pathname = "/projects/sweetdreams/index.html";
+    return NextResponse.rewrite(url);
+  }
+
   const pathnameLocale = locales.find(
     (locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`),
   );

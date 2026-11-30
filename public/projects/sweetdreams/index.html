@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sweet Dreams — trdelník baked over fire, Prague Old Town</title>
+<meta name="description" content="Trdelník, Prague's chimney cake, rolled by hand and baked over open flame in five Old Town shops between Celetná and Charles Bridge.">
+<link rel="preload" href="/projects/sweetdreams/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/projects/sweetdreams/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sd-symbol" viewBox="0 0 64 64">
+    <rect x="28.5" y="1" width="7" height="62" rx="3.5" fill="currentColor"/>
+    <g fill="#C4122F">
+      <rect x="15" y="9" width="34" height="10" rx="5" transform="rotate(-16 32 14)"/>
+      <rect x="13" y="21" width="38" height="10" rx="5" transform="rotate(-16 32 26)"/>
+      <rect x="11" y="33" width="42" height="10" rx="5" transform="rotate(-16 32 38)"/>
+      <rect x="9" y="45" width="46" height="10" rx="5" transform="rotate(-16 32 50)"/>
+    </g>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="mark" href="#top" aria-label="Sweet Dreams, home"><svg aria-hidden="true"><use href="#sd-symbol"/></svg><span>sweet dreams</span></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#shops">Shops</a></li>
+    <li><a href="#events">Events &amp; orders</a></li>
+  </ul></nav>
+  <div class="right">
+    <div class="lang" aria-label="Language"><a href="#" aria-current="true">EN</a><a href="#" lang="de">DE</a><a href="#" lang="cs">CZ</a></div>
+    <a class="btn" href="#shops">Find a shop</a>
+  </div>
+</header>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<main id="top">
+  <section class="hero" id="hero" aria-labelledby="h1">
+    <div class="hero-pin">
+      <div class="hero-copy">
+        <h1 id="h1"><span>Rolled by hand.</span><span>Baked by fire.</span></h1>
+        <p class="sub">Sweet Dreams bakes trdelník, Prague’s chimney cake, over open flame in five shops between Celetná and Charles Bridge. Filled to order, eaten warm, best with sticky fingers.</p>
+        <div class="actions">
+          <a class="btn" href="#menu">See the menu <span class="arr" aria-hidden="true">→</span></a>
+          <a class="link" href="#shops">Find the nearest shop</a>
+        </div>
+      </div>
+      <div class="stages" aria-live="polite">
+        <div class="stage-txt on" data-stage="0"><b>Wrapped by hand</b><p>A ribbon of dough wound around a beech spit, the trdlo, which gives the cake its name.</p></div>
+        <div class="stage-txt" data-stage="1"><b>Turned over fire</b><p>Four minutes over open flame, until the outside crackles and the inside stays soft.</p></div>
+        <div class="stage-txt" data-stage="2"><b>Rolled in sugar</b><p>Straight off the spit into sugar and crushed walnuts, so the crust caramelises.</p></div>
+        <div class="stage-txt" data-stage="3"><b>Filled to order</b><p>Whipped cream, ice cream, fresh strawberries, a chocolate rim. Your call, your mess.</p></div>
+      </div>
+      <div class="progress" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </section>
+
+  <section class="intro lift" aria-label="About trdelník">
+    <p class="rv">Trdelník isn’t an ancient Czech secret. It’s <span class="thumb"><img src="/projects/sweetdreams/img/r-dough.jpg" alt="raw dough wound on a spit" width="160" height="110"></span> dough, <span class="thumb"><img src="/projects/sweetdreams/img/r-fire.jpg" alt="cake turning over flames" width="160" height="110"></span> fire and <span class="thumb"><img src="/projects/sweetdreams/img/r-sugar.jpg" alt="sugar crust close up" width="160" height="110"></span> sugar, and we simply refuse to make it badly.</p>
+    <div class="facts">
+      <div class="rv"><b>4 min</b><span>over open flame, every single one</span></div>
+      <div class="rv"><b>5</b><span>shops on and around the Royal Route</span></div>
+      <div class="rv"><b>0</b><span>chimneys baked in advance</span></div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu" aria-labelledby="menu-h">
+    <div class="menu-list lift">
+      <h2 id="menu-h">The menu</h2>
+      <ul id="menu-items"></ul>
+      <div class="menu-fact" id="fact-mobile"><div class="price swap" data-f="price"></div><p class="swap" data-f="desc"></p></div>
+      <p class="menu-note">Every chimney is baked fresh on the spit. Prices in CZK, VAT included. Ask us about allergens; nuts are part of the crust.</p>
+    </div>
+    <div class="menu-stage">
+      <div class="disc" id="disc"><div class="disc-slot" id="slot-menu"></div></div>
+      <div class="menu-fact lift" id="fact"><div class="price swap" data-f="price"></div><p class="swap" data-f="desc"></p></div>
+    </div>
+  </section>
+
+  <section class="route" id="shops" aria-labelledby="shops-h">
+    <div class="route-head lift">
+      <h2 id="shops-h">Five shops,</h2><div class="gap" aria-hidden="true"></div><h2>one walk.</h2>
+    </div>
+    <div class="route-intro lift">
+      <p>All five stand on the old coronation route from the Powder Tower to Charles Bridge, or one street off it. Wherever you are in Old Town, a warm trdelník is a few minutes away.</p>
+      <div class="from" role="group" aria-label="Where are you starting from?">
+        <span>I’m near</span>
+        <button type="button" data-from="tower" aria-pressed="true">Powder Tower</button>
+        <button type="button" data-from="square" aria-pressed="false">Old Town Square</button>
+        <button type="button" data-from="bridge" aria-pressed="false">Charles Bridge</button>
+      </div>
+    </div>
+    <ol class="rows" id="rows">
+      <li class="rider" aria-hidden="true"><div class="rider-slot" id="slot-route"></div></li>
+    </ol>
+    <div class="route-map lift">
+      <div>
+        <h3>The route, drawn</h3>
+        <p>From the Powder Tower down Celetná, across Old Town Square, through Jilská and Karlova to the bridge, and over the river to Mostecká. Five stops, roughly twenty minutes if you don’t stop to eat. You will stop to eat.</p>
+      </div>
+      <svg viewBox="0 0 640 360" role="img" aria-label="Map of the Royal Route with the five Sweet Dreams shops">
+        <path d="M150 0 C 140 90, 170 200, 150 360 L 220 360 C 240 200, 210 90, 222 0 Z" fill="#3E5E66"/>
+        <path d="M40 120 C 80 140, 90 190, 110 196 L 236 204 C 262 206, 280 204, 296 192 C 320 176, 336 232, 362 232 C 398 232, 412 206, 432 198 C 446 182, 448 154, 462 146 L 530 136 L 600 120" fill="none" stroke="#F6EEE5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 13"/>
+        <g fill="#C4122F" stroke="#2B1410" stroke-width="4">
+          <circle cx="530" cy="136" r="12"/><circle cx="432" cy="198" r="12"/><circle cx="362" cy="232" r="12"/><circle cx="296" cy="192" r="12"/><circle cx="96" cy="186" r="12"/>
+        </g>
+        <circle cx="600" cy="120" r="7" fill="#F6EEE5"/><circle cx="40" cy="120" r="7" fill="#F6EEE5"/>
+        <g fill="#F6EEE5" font-family="Instrument Sans, sans-serif" font-size="16" font-weight="600">
+          <text x="498" y="172">Celetná 26</text><text x="446" y="226">Melantrichova 12</text><text x="326" y="268">Jilská 24</text><text x="258" y="166">Karlova 12</text><text x="58" y="226">Mostecká 9</text>
+        </g>
+        <g fill="#E6D3C6" font-family="Instrument Sans, sans-serif" font-size="15">
+          <text x="630" y="100" text-anchor="end">Powder Tower</text><text x="166" y="30">Vltava</text><text x="16" y="100">Castle</text><text x="440" y="122">Old Town Sq.</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="events lift" id="events" aria-labelledby="events-h">
+    <div>
+      <h2 id="events-h" class="rv">We bring the fire to you.</h2>
+      <p class="lead rv">Weddings, company parties, Christmas markets, film sets. We set up a live trdelník stand with our own bakers and spits, or deliver trays of mini chimneys ready to fill. Tell us the date and the headcount; we reply within one working day.</p>
+      <ul class="offers">
+        <li class="rv"><b>Live stand</b><span>Two bakers, open fire, filled to order. From 80 guests, anywhere within 60 km of Prague.</span></li>
+        <li class="rv"><b>Mini trays</b><span>24 bite-size chimneys with three fillings, picked up or delivered warm across Prague.</span></li>
+        <li class="rv"><b>Market pitch</b><span>A branded booth for seasonal markets and festivals, staffed for the whole run.</span></li>
+      </ul>
+    </div>
+    <form class="enq rv" id="enq" action="mailto:events@sweetdreams.cz" method="post" enctype="text/plain">
+      <h3>Tell us about it</h3>
+      <fieldset style="border:0;display:grid;gap:8px"><legend style="font-size:15px;font-weight:600;margin-bottom:6px">What’s the occasion?</legend>
+        <div class="kinds">
+          <label><input type="radio" name="kind" value="Wedding" checked><span>Wedding</span></label>
+          <label><input type="radio" name="kind" value="Company event"><span>Company event</span></label>
+          <label><input type="radio" name="kind" value="Market or festival"><span>Market</span></label>
+          <label><input type="radio" name="kind" value="Something else"><span>Something else</span></label>
+        </div>
+      </fieldset>
+      <div class="f2">
+        <label>Date<input type="date" name="date" required></label>
+        <label>Guests<input type="number" name="guests" min="10" step="10" placeholder="120" required></label>
+      </div>
+      <div class="f2">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label>Anything we should know<textarea name="message" placeholder="Venue, timing, favourite filling…"></textarea></label>
+      <button class="btn" type="submit">Send the enquiry <span class="arr" aria-hidden="true">→</span></button>
+      <p class="fine">Opens your email app with everything filled in, or write to events@sweetdreams.cz.</p>
+    </form>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-h">
+    <div class="cta-slot" id="slot-cta"></div>
+    <div class="cta-text lift">
+      <h2 id="cta-h" class="rv">Still warm. Come&nbsp;get&nbsp;one.</h2>
+      <p class="rv">Open every day in Old Town, from mid-morning until late. No booking, no queue jumping, just follow the smell of burnt sugar.</p>
+      <div class="from-price rv">From 179 Kč</div>
+      <a class="btn rv" href="#shops">Find the nearest shop <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="lift" aria-labelledby="foot-h">
+  <div class="card">
+    <div>
+      <h2 id="foot-h">Sweet dreams,</h2>
+      <p class="msg">thanks for scrolling all the way down. The real thing smells a lot better than this page. See you on Karlova, or at your party.</p>
+    </div>
+    <ul class="addr">
+      <li class="stamp"><img src="/projects/sweetdreams/img/r-filled.jpg" alt="filled trdelník" width="180" height="240"></li>
+      <li><a href="mailto:hello@sweetdreams.cz">hello@sweetdreams.cz</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#shops">Five shops in Prague 1</a></li>
+      <li><a href="/projects/sweetdreams/brand.html">Brand guidelines</a></li>
+    </ul>
+    <p class="imprint">© 2026 Sweet Dreams, Prague · Design &amp; development UI Therapy</p>
+  </div>
+  <div class="bigword" aria-hidden="true">sweet dreams</div>
+</footer>
+
+<script src="/projects/sweetdreams/main.js"></script>
+</body>
+</html>
