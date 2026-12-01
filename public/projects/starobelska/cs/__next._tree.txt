@@ -1,5 +1,5 @@
-:HL["/projects/starobelska/_next/static/chunks/04k4_nfwh7jt4.css","style"]
+:HL["/projects/starobelska/_next/static/chunks/3q3qbbqhh05tx.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"cs","s":[]},"h":112,"c":"$Q2"}]]
-0:{"b":"ObfZ0yY3SMXkmINnQRYJ0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mNQa9FOj_YPcI_F2KRA5s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
