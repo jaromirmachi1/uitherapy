@@ -1,6 +1,6 @@
-:HL["/projects/starobelska/_next/static/chunks/3q3qbbqhh05tx.css","style"]
+:HL["/projects/starobelska/_next/static/chunks/3562pamwkp81k.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"galerie","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"cs","s":[]},"h":112,"c":"$Q2"}]]
-0:{"b":"VJRrF43iKUqaEGOiN3DLL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hI_pHospxGER-jV4avABJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
